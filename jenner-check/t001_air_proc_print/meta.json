@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_air_proc_print",
+  "source_file": "AIR.sas",
+  "source_blob_sha": "8b9e4791f0f4518bf1fa1fbd4ef91c81e6524edb",
+  "source_commit": "95c7f2045a608e90673c8eedfeb96579ff78e6c2",
+  "notes": "Script is a two-line PROC PRINT against sashelp.air (a Jenner/SAS built-in sample dataset), so it is byte-identical to the repo's own AIR.sas with no substitution needed -- no external libname, no macro, no hardcoded path. Verified reproducible across two independent POSTs to /v1/run."
+}
